@@ -150,42 +150,38 @@
 
 ### CREATE
 
-- As a logged in user, I would like to make a server so that I can create an online community
+- As a logged in user, I would like to be able to send private messages to another user
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button to add a server
-- Enter a server name and upload a server image
+- Click on a user and message them directly
 
 ### READ
 
-- As a logged in user, I want to see every server I am a member of and the corresponding server channels
+- As a logged in user, I want to see messages I sent privately to another user and messages the other user sent to me
 
 #### Acceptance Criteria: I should be able to...
 
-- Click server sidebar image to navigate to server
-- View all channels from selected server
+- Click on a user and see our private conversation
 
 ### UPDATE
 
-- As an authorized owner, I want to update servers of mine so that I can correct any mistakes I've made.
+- As an authorized owner, I want to edit my messages so that I can correct any mistakes I've made.
 
 #### Acceptance Criteria: I should be able to...
 
-- Right click server sidebar image to access server settings
-- Change my server's name
-- Receive error messages if I type too many characters
-- Change my server's image
-- Click a button to cancel the edit if needed and close the modal
-- Click a button that submits the updates when I'm ready
+- Right click on a private message I sent 
+- Change the content of my private message
+- Click a button to cancel the edit if needed
+- Click a button that submits the edited message when ready
 
 ### DELETE
 
-- As an authorized user, I want to be able to delete a server of mine
+- As an authorized user, I want to be able to delete a private message of mine
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button on the modal that will pop up a confirmation message before completely deleting the server
+- Click on a private message and receive a pop up a confirmation message before completely deleting the message
 - Cancel or confirm deletion
-- See my server disappear off the sidebar so that I know it's been deleted
-- Never see the server on the sidebar again
+- See my private message disappear from the chat so I know it's been deleted
+- Never see my private message again
