@@ -58,45 +58,47 @@
 
 ### CREATE
 
-- As a logged in user, I would like to make a server so that I can create an online community
+- As a server member, I would like to view all channels within that server that I have permissions for
+- As a server member, I would like to post messages in the channels
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button to add a server
-- Enter a server name and upload a server image
+- Click a server
+- See channels I have permissions for
+- Add, Remove, Edit my posts
+- View all posts in a channel
 
 ### READ
 
-- As a logged in user, I want to see every server I am a member of and the corresponding server channels
+- As a server member, I want to see every channel I have permissions for
+- As a server member, I want to view all posts in that channel
 
 #### Acceptance Criteria: I should be able to...
 
-- Click server sidebar image to navigate to server
-- View all channels from selected server
+- View a channel's posts I have permissions to view
+- View all channels I have permissions for from selected server
 
 ### UPDATE
 
-- As an authorized owner, I want to update servers of mine so that I can correct any mistakes I've made.
+- As an authorized owner, I want to update posts of mine so that I can correct any mistakes I've made.
 
 #### Acceptance Criteria: I should be able to...
 
-- Right click server sidebar image to access server settings
-- Change my server's name
-- Receive error messages if I type too many characters
-- Change my server's image
-- Click a button to cancel the edit if needed and close the modal
+- Hover over my message and see an edit option
+- Edit the content within my post
+- Will not posts empty message
+- Click a button to cancel the edit if needed
 - Click a button that submits the updates when I'm ready
 
 ### DELETE
 
-- As an authorized user, I want to be able to delete a server of mine
+- As an authorized user, I want to be able to delete a post
 
 #### Acceptance Criteria: I should be able to...
 
-- Click a button on the modal that will pop up a confirmation message before completely deleting the server
-- Cancel or confirm deletion
-- See my server disappear off the sidebar so that I know it's been deleted
-- Never see the server on the sidebar again
+- Hover over my message and see a delete option
+- Verify delete if clicked
+- Click a button to cancel the delete if needed
 
 ## 3. Live Chat
 
