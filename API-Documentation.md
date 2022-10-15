@@ -1,42 +1,42 @@
 # /users
- - get all users
- - create user
+ - GET: get all users
+ - POST: create user
 
 # /users/:userId
  - get one user
- - update one user
- - delete one user
+ - PUT: update one user
+ - DELETE: delete one user
 
 # /servers
- - get all servers
- - create a server
+ - GET :get all servers
+ - POST: create a server
 
 # /servers/:serverId
   - get a server
-  - update a server
-  - delete a server 
+  - PUT: update a server
+  - DELETE: delete a server 
 
 # /servers/:serverId/channels
-  - get all channels for the server
-  - create channel for server
+  - GET: get all channels for the server
+  - POST: create channel for server
 
 # /servers/:serverId/channels/:channelId
-  - get one channel
-  - update channel
-  - delete channel
+  - get one server channel
+  - PUT: update server channel
+  - DELETE: delete server channel
 
-# /channels
-  - get all channels
-  - create channel
+# /channels/me
+  - GET: get all direct message channels
+  - POST: create direct message channel
 
-# /channels/:channelId
-  - delete channel
-  - update channel 
+# /channels/me/:channelId
+  - DELETE: delete channel
+  - PUT: update channel 
 
 # /channels/:channelId/messages
-  - get messages for a channel
-  - create messsage for a channel
+  - GET: get messages for a channel
+  - POST: create messsage for a channel
 
 # /mesesages/:messageId
-  - update message
-  - delete message
+  - PUT: update message
+  - DELETE: delete message
