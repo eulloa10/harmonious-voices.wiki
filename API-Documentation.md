@@ -25,6 +25,10 @@
   - update channel
   - delete channel
 
-# /messages
+# /channels/:channelId/messages
+  - get messages for a channel
+  - create messsage for a channel
 
-# /friends
+# /channels/:channelId/messages/:messageId
+ - update a message
+ - delete a message
