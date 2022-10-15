@@ -100,7 +100,7 @@
 - Verify delete if clicked
 - Click a button to cancel the delete if needed
 
-## 3. Live Chat
+## 3. Channel Messages
 
 ### CREATE
 
@@ -120,7 +120,7 @@
 #### Acceptance Criteria: I should be able to...
 
 - Click on a certain channel that's tied to a particular server
-- Scroll through the live chat feed to see member's postings
+- Scroll through the message feed to see member's postings
 
 ### UPDATE
 
@@ -128,7 +128,7 @@
 
 #### Acceptance Criteria: I should be able to...
 
-- User hovers over their posting on the live chat
+- User hovers over their posting in the message feed
 - Click on the edit button that appears over their posting
 - Posting will be changed into a form
 - Change the posting message or image
@@ -142,11 +142,11 @@
 
 #### Acceptance Criteria: I should be able to...
 
-- User hovers over their posting on the live chat
+- User hovers over their posting on the message feed
 - Click on the "Show More" button that appears over their posting
 - Click on the "Delete" button
 - A modal will appear asking the user if they are sure about deleting their message
-- Once the second submit button is clicked, the posting will be removed from the live chat
+- Once the second submit button is clicked, the posting will be removed from the message feed
 
 ## 4. Direct Messaging via Private Server
 
