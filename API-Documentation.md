@@ -25,10 +25,18 @@
   - update channel
   - delete channel
 
+# /channels
+  - get all channels
+  - create channel
+
+# /channels/:channelId
+  - delete channel
+  - update channel 
+
 # /channels/:channelId/messages
   - get messages for a channel
   - create messsage for a channel
 
-# /channels/:channelId/messages/:messageId
- - update a message
- - delete a message
+# /mesesages/:messageId
+  - update message
+  - delete message
