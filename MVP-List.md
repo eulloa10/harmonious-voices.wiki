@@ -12,12 +12,12 @@
 - Users can view a channel
 - Users can delete a channel
 
-## 3. Live Chat
+## 3. Channel Messages
 
-- Users can create a live chat message
-- Users can edit a live chat message
-- Users can view a live chat message
-- Users can delete a live chat message
+- Users can create a channel message
+- Users can edit a channel message
+- Users can view a channel message
+- Users can delete a channel message
 
 ## 4. Direct Messaging via Private Server
 
