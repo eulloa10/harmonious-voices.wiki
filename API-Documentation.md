@@ -72,7 +72,7 @@ IDEAS...
 - DELETE: Deletes a server owned by the current user
 
 
-# Server-Channel Endpoints
+# Channels within Servers Endpoints
 
 ### /servers/:serverId/channels
 - GET: Returns all channels that belong to a certain channel
