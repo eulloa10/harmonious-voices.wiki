@@ -40,3 +40,11 @@
 # /mesesages/:messageId
   - PUT: update message
   - DELETE: delete message
+
+
+IDEAS?
+
+# /me
+
+- GET: Returns current user's information
+
