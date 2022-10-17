@@ -42,7 +42,7 @@
   - DELETE: delete message
 
 
-IDEAS...
+# IDEAS...
 
 # Session Endpoints
 
