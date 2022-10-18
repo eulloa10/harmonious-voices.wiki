@@ -1,6 +1,6 @@
 # Slices of State
 
-## Home Page, non logged in user
+# Home Page, non logged in user
 * state: {
 >* session: {}
 >* servers: {}
@@ -9,7 +9,7 @@
 * }
 
 
-## After Logging In
+# After Logging In
 * state: {
 >* session: { user: {userId: int, username: string, profileImage: string}}
 >* servers: { serverId : { serverId : int, serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string }, serverId: { serverId : int, serverName : string, serverImage : string } }
