@@ -6,6 +6,7 @@
 
 ### below is an example of small example of logging/clicking on a server for a discord application
 
+
 # Slices of State
 
 ## Home Page, non logged in user
@@ -15,6 +16,7 @@
 >* currentServer: {}
 >* dmRooms: {}
 * }
+
 
 ## After Logging In
 * state: {
@@ -32,4 +34,15 @@
 >* servers: {serverId: {serverId: int, serverName: string, serverPicture: string}, serverId: {serverId: int, serverName: string, serverPicture: string}, serverId: {serverId: int, serverName: string, serverPicture: string} }
 >* currentServer: { serverId: { serverId : int, serverName: string, serverPicture : string, serverChannels : { channelId : { channelId : int, channelName : string }, channelId: { channelId: int, channelName : string } }, serverMembers : {membersObj}, currentChannel : { channelId : { channelObj } }
 >* dmRooms: {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}}
+* }
+
+
+# Clicking on a channel
+
+* state: {
+>* session: { user: {userId: int, username: string, profilePicture: string}}
+>* servers: {serverId: {serverId: int, serverName: string, serverPicture: string}, serverId: {serverId: int, serverName: string, serverPicture: string}, serverId: {serverId: int, serverName: string, serverPicture: string} }
+>* currentServer: { serverId: { serverId : int, serverName: string, serverPicture : string, serverChannels : { channelId : { channelId : int, channelName : string }, channelId: { channelId: int, channelName : string } }, serverMembers : {membersObj}, currentChannel : { channelId : { channelObj } }
+>* dmRooms: {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}, {dmRoomId: {dmRoomId:int, dmRoomMembers: []}}
+>* messages: {channelId: int, channelMessages: [{messageId: int}]}
 * }
