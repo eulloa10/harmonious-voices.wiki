@@ -1,15 +1,5 @@
 # User Stories
 
-## User stories will tell the begining to end User experience of your application
-
-- You should at minimum have a user story for each crud functionality of each one of your features
-- Include stories for logged in and logged out users
-- Start with a small example of how you would like to see that feature used
-
-### Then give Acceptance criteria below
-
-- acceptance criteria will be a description of everything that will happen to make this user experience possible
-
 ## 1. Servers
 
 ### CREATE
